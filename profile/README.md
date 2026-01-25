@@ -1,5 +1,15 @@
 # City of San Francisco
 
+<p align="center" width="100%">
+  <img height="250" src="https://github.com/city-of-san-francisco/.github/blob/main/assets/logo.svg" />
+</p>
+
+
+<p align="center" width="100%">
+   <a href="https://github.com/constructive-io/pgsql-parser/blob/main/LICENSE-MIT"><img height="20" src="https://img.shields.io/badge/license-MIT-blue.svg"/></a>
+</p>
+
+
 Our mission is to organize all the information and data for developers who want to help build innovative and helpful technology for the city of San Francisco.
 
 ## What We Do
