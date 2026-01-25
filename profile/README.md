@@ -6,7 +6,7 @@
 
 
 <p align="center" width="100%">
-   <a href="https://github.com/constructive-io/pgsql-parser/blob/main/LICENSE-MIT"><img height="20" src="https://img.shields.io/badge/license-MIT-blue.svg"/></a>
+   <a href="https://github.com/city-of-san-francisco/license"><img height="20" src="https://img.shields.io/badge/license-SF-blue.svg"/></a>
 </p>
 
 > **Disclaimer**: This project is not officially affiliated with the City and County of San Francisco. This is a proof of concept created because we believe there's significant potential to benefit the city through technology and open data. We are aiming to work with the Mayor's Office of Innovation and ultimately hand over the keys to make this an official resource.
