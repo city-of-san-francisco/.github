@@ -28,7 +28,7 @@ We curate and maintain resources that make it easier to work with San Francisco'
 |------------|-------------|
 | [city-of-san-francisco](https://github.com/city-of-san-francisco/city-of-san-francisco) | Complete guide to SF civic data APIs and datasets |
 | [sf-boilerplates](https://github.com/city-of-san-francisco/sf-boilerplates) | Starter templates for civic tech projects |
-| [sf-bot](https://github.com/city-of-san-francisco/sf-bot) | PostgreSQL-based tools for SF data |
+| [sf-rag-utils](https://github.com/city-of-san-francisco/sf-rag-utils) | PostgreSQL-based agentic RAG tools for SF data |
 
 ## Get Involved
 
