@@ -11,7 +11,7 @@
 
 > **Disclaimer**: This project is not officially affiliated with the City and County of San Francisco. This is a proof of concept created because we believe there's significant potential to benefit the city through technology and open data. We are aiming to work with the Mayor's Office of Innovation and ultimately hand over the keys to make this an official resource.
 
-Our mission is to organize all the information and data for developers who want to help build innovative and helpful technology for the city of San Francisco.
+Our mission is to organize all the information and data for developers who want to help build innovative and helpful technology for San Francisco.
 
 ## What We Do
 
@@ -26,7 +26,7 @@ We curate and maintain resources that make it easier to work with San Francisco'
 
 | Repository | Description |
 |------------|-------------|
-| [city-of-san-francisco](https://github.com/city-of-san-francisco/city-of-san-francisco) | Complete guide to SF civic data APIs and datasets |
+| [San Francisco Data](https://github.com/city-of-san-francisco/city-of-san-francisco) | Complete guide to SF civic data APIs and datasets |
 | [sf-boilerplates](https://github.com/city-of-san-francisco/sf-boilerplates) | Starter templates for civic tech projects |
 | [sf-rag-utils](https://github.com/city-of-san-francisco/sf-rag-utils) | PostgreSQL-based agentic RAG tools for SF data |
 
