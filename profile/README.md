@@ -1,46 +1,41 @@
-# San Francisco Data for Developers
+# San Francisco Data
 
-<p align="center" width="100%">
-  <img height="250" src="https://github.com/city-of-san-francisco/.github/blob/main/assets/logo.svg" />
-</p>
+San Francisco Data is an independent open-source collection of civic data guides, developer tools, and 3D examples for San Francisco. Query public datasets through [DataSF](https://data.sf.gov/) and its Socrata API, or use Vim3D to turn public map layers, terrain, and reusable models into scenes.
 
+> This project is not affiliated with the City and County government.
 
-<p align="center" width="100%">
-   <a href="https://github.com/city-of-san-francisco/license"><img height="20" src="https://img.shields.io/badge/license-SF-blue.svg"/></a>
-</p>
+**Working with an AI agent?** Start with the [Agent Skills Quickstart](https://github.com/city-of-san-francisco/.github/blob/main/AGENT_SKILLS.md) for installable skills and prompts you can paste into your agent.
 
-> **Disclaimer**: This project is not officially affiliated with the City and County of San Francisco. This is a proof of concept created because we believe there's significant potential to benefit the city through technology and open data. We are aiming to work with the Mayor's Office of Innovation and ultimately hand over the keys to make this an official resource.
+## Start here
 
-Our mission is to organize all the information and data for developers who want to help build innovative and helpful technology for San Francisco.
+**Query DataSF.** Fetch one row from the Registered Business Locations dataset (no token needed for this example):
 
-## What We Do
+```sh
+curl --fail --silent --show-error 'https://data.sf.gov/resource/g8m3-pdis.json?$limit=1'
+```
 
-We curate and maintain resources that make it easier to work with San Francisco's civic data:
+**Build a 3D scene.** With Git, Node.js 22, and pnpm 10.34.5:
 
-- **API Documentation** - Comprehensive guides to DataSF, transit APIs, 311 services, and more
-- **Code Examples** - Ready-to-use snippets in Python, JavaScript, and other languages
-- **Boilerplate Projects** - Templates to jumpstart your civic tech applications
-- **Data Tools** - Utilities for working with San Francisco's open datasets
+```sh
+git clone https://github.com/city-of-san-francisco/vim3d-sf-starter.git
+cd vim3d-sf-starter
+pnpm install --frozen-lockfile
+pnpm scene --list
+pnpm scene alamo-square --offline
+```
 
-## Featured Resources
+The generated scene is at `packages/sf-scenes/dist/alamo-square.vim3d`. Offline mode keeps the authored scene geometry and skips live data layers. For live vector layers without elevation, run `pnpm scene alamo-square --flat`.
 
-| Repository | Description |
-|------------|-------------|
-| [San Francisco Data](https://github.com/city-of-san-francisco/city-of-san-francisco) | Complete guide to SF civic data APIs and datasets |
-| [sf-boilerplates](https://github.com/city-of-san-francisco/sf-boilerplates) | Starter templates for civic tech projects |
-| [sf-rag-utils](https://github.com/city-of-san-francisco/sf-rag-utils) | PostgreSQL-based agentic RAG tools for SF data |
+## Repositories
 
-## Get Involved
+| Repository | What you'll find |
+| --- | --- |
+| [San Francisco Civic Data & APIs](https://github.com/city-of-san-francisco/city-of-san-francisco) | Developer reference for DataSF, transit, 311, housing, and other public datasets and APIs. |
+| [vim3d-sf-starter](https://github.com/city-of-san-francisco/vim3d-sf-starter) | Scene recipes, DataSF loaders, procedural models, and agent skills. |
+| [sf-boilerplates](https://github.com/city-of-san-francisco/sf-boilerplates) | Templates for scaffolding PostgreSQL workspaces and modules with pgpm. |
+| [sf-rag-utils](https://github.com/city-of-san-francisco/sf-rag-utils) | A pgpm workspace for database-backed AI applications, with PostgreSQL development and testing skills. |
+| [housing-hub](https://github.com/city-of-san-francisco/housing-hub) | A civic-tech workspace for making San Francisco housing data easier to use. |
+| [where2liv](https://github.com/city-of-san-francisco/where2liv) | A home energy cost estimator and route-planning project. |
+| [The San Francisco License](https://github.com/city-of-san-francisco/license) | A permissive open-source software license. Check dataset terms separately. |
 
-San Francisco has over 1,100 open datasets available through [DataSF](https://data.sfgov.org). Whether you're building transit apps, neighborhood dashboards, or civic engagement tools, we want to help you get started.
-
-- Browse our repositories for documentation and examples
-- Open issues with questions or suggestions
-- Submit pull requests to improve our resources
-- Share what you build with the community
-
-## Quick Links
-
-- [DataSF Open Data Portal](https://data.sfgov.org)
-- [511 SF Bay Transit API](https://511.org/open-data/transit)
-- [BART Developer Resources](https://www.bart.gov/about/developers)
+To contribute, open an issue or pull request in the repository that owns the docs, tool, or scene you want to improve.
