@@ -1,4 +1,4 @@
-# City of San Francisco Data
+# San Francisco Data for Developers
 
 <p align="center" width="100%">
   <img height="250" src="https://github.com/city-of-san-francisco/.github/blob/main/assets/logo.svg" />
