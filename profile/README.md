@@ -15,6 +15,41 @@ San Francisco Data is an independent open-source collection of civic data guides
 
 **Working with an AI agent?** Start with the [Agent Skills Quickstart](https://github.com/city-of-san-francisco/.github/blob/main/AGENT_SKILLS.md) for installable skills and prompts you can paste into your agent.
 
+## 3D San Francisco scenes
+
+Explore open-source San Francisco scenes built with [vim3d-sf-starter](https://github.com/city-of-san-francisco/vim3d-sf-starter), live DataSF layers, and procedural landmark models:
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://github.com/city-of-san-francisco/vim3d-sf-starter"><img src="https://raw.githubusercontent.com/city-of-san-francisco/assets/main/renders/sf-skyline-sunset.jpg" alt="Downtown San Francisco skyline at sunset" width="280" /></a><br />
+      <sub>Downtown Skyline</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/city-of-san-francisco/vim3d-sf-starter"><img src="https://raw.githubusercontent.com/city-of-san-francisco/assets/main/renders/bay-bridge-sunset.jpg" alt="Bay Bridge sunset view toward downtown San Francisco" width="280" /></a><br />
+      <sub>Bay Bridge Sunset</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/city-of-san-francisco/vim3d-sf-starter"><img src="https://raw.githubusercontent.com/city-of-san-francisco/assets/main/renders/ferry-building.jpg" alt="Ferry Building and Embarcadero" width="280" /></a><br />
+      <sub>Ferry Building</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://github.com/city-of-san-francisco/vim3d-sf-starter"><img src="https://raw.githubusercontent.com/city-of-san-francisco/assets/main/renders/grace-cathedral.jpg" alt="Grace Cathedral on Nob Hill" width="280" /></a><br />
+      <sub>Grace Cathedral</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/city-of-san-francisco/vim3d-sf-starter"><img src="https://raw.githubusercontent.com/city-of-san-francisco/assets/main/renders/coit-tower.jpg" alt="Coit Tower on Telegraph Hill" width="280" /></a><br />
+      <sub>Coit Tower</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/city-of-san-francisco/vim3d-sf-starter"><img src="https://raw.githubusercontent.com/city-of-san-francisco/assets/main/renders/golden-gate-park.jpg" alt="Golden Gate Park aerial view" width="280" /></a><br />
+      <sub>Golden Gate Park</sub>
+    </td>
+  </tr>
+</table>
+
 ## Start here
 
 **Query DataSF.** Fetch one row from the Registered Business Locations dataset (no token needed for this example):
