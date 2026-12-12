@@ -4,15 +4,18 @@ Pick a task, give your agent the matching skills, and paste a [starter prompt](#
 
 ## Build a scene or work with live map data
 
-Clone [vim3d-sf-starter](https://github.com/city-of-san-francisco/vim3d-sf-starter) and open it as your agent's workspace. The following five skills are already checked in under [`.agents/skills/`](https://github.com/city-of-san-francisco/vim3d-sf-starter/tree/main/.agents/skills):
+Clone [vim3d-sf-starter](https://github.com/city-of-san-francisco/vim3d-sf-starter) and open it as your agent's workspace. The following six skills are already checked in under [`.agents/skills/`](https://github.com/city-of-san-francisco/vim3d-sf-starter/tree/main/.agents/skills):
 
 | Skill | Use it for |
 | --- | --- |
 | [`sf-scenes`](https://github.com/city-of-san-francisco/vim3d-sf-starter/blob/main/.agents/skills/sf-scenes/SKILL.md) | Choosing a starter recipe, editing its config and graph, and checking the result. |
 | [`sf-geodata`](https://github.com/city-of-san-francisco/vim3d-sf-starter/blob/main/.agents/skills/sf-geodata/SKILL.md) | Finding verified SF dataset IDs and fields, querying a small area, and crediting sources. |
 | [`vim3d-scenes`](https://github.com/city-of-san-francisco/vim3d-sf-starter/blob/main/.agents/skills/vim3d-scenes/SKILL.md) | Vim3D scene syntax, cameras, lighting, animation, and checks. |
+| [`vim3d-channel-expressions`](https://github.com/city-of-san-francisco/vim3d-sf-starter/blob/main/.agents/skills/vim3d-channel-expressions/SKILL.md) | Driving parameters with `expr`, `$F`/`$T`, `ch()`/`chf()`/`cht()`, `/ch` channels, audio and plugin channels, and point expressions. |
 | [`vim3d-public-data`](https://github.com/city-of-san-francisco/vim3d-sf-starter/blob/main/.agents/skills/vim3d-public-data/SKILL.md) | Choosing public-data readers and bounding requests and caches to the view. |
 | [`vim3d-city-gis`](https://github.com/city-of-san-francisco/vim3d-sf-starter/blob/main/.agents/skills/vim3d-city-gis/SKILL.md) | Projecting and rendering geospatial layers, terrain, and buildings together. |
+
+The channel expressions skill summarizes the [Vim3D 2.0 specification](https://github.com/pyramation/vim3d/blob/master/docs/SPEC-2.md), which is the normative reference. District recipes and compiled scenes are Flow-Based Programming graphs; read the [`fbp` skill](https://github.com/constructive-io/fbp/blob/main/.agents/skills/fbp/SKILL.md) before editing graph structure.
 
 - **Codex, Cursor, or [Devin CLI](https://docs.devin.ai/cli/extensibility/skills/overview):** Use the checked-in `.agents/skills/` directly. Name the skills you want in your prompt.
 - **[Claude Code](https://code.claude.com/docs/en/skills):** From the starter checkout, copy the whole skill set to its project skill directory so the skills can still link to each other:
@@ -42,6 +45,10 @@ The first command lists discoverable skills without installing them. Replace `co
 **Build a scene without live data**
 
 > In vim3d-sf-starter, read the sf-scenes skill. Run `pnpm install --frozen-lockfile`, then `pnpm scene --list` and `pnpm scene alamo-square --offline`. Tell me where the scene was generated and which live layers were skipped.
+
+**Animate with a channel expression**
+
+> In vim3d-sf-starter, read vim3d-scenes and vim3d-channel-expressions. Add a sphere to a small scene, drive its height from a `/ch` ramp channel with `expr` and `ch()`, clamp it with `range`, then compile and evaluate the scene and report any diagnostics.
 
 **Investigate a DataSF layer**
 
