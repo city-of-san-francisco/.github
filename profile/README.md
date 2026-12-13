@@ -68,6 +68,36 @@ Explore open-source San Francisco scenes built with [vim3d-sf-starter](https://g
       <sub>Civic Pulse</sub>
     </td>
   </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/city-of-san-francisco/vim3d-sf-starter/blob/main/.agents/skills/embarcadero-flood-sim/SKILL.md"><img src="https://raw.githubusercontent.com/city-of-san-francisco/assets/main/renders/embarcadero-flood-storm-surge.jpg" alt="Modeled storm-surge inundation along the Embarcadero and at the Ferry Building" width="280" /></a><br />
+      <sub>Embarcadero Flood Simulation</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/city-of-san-francisco/vim3d-sf-starter#housing-permits-and-the-affordable-housing-pipeline"><img src="https://raw.githubusercontent.com/city-of-san-francisco/assets/main/renders/sf-permits-housing-hero.png" alt="Housing permit and affordable housing pipeline markers across the skyline from SoMa" width="280" /></a><br />
+      <sub>Housing Permits and Affordable Housing</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/city-of-san-francisco/vim3d-sf-starter#bay-wheels-bikeshare-pulse"><img src="https://raw.githubusercontent.com/city-of-san-francisco/assets/main/renders/bay-wheels.jpg" alt="Bay Wheels bike and dock availability across downtown San Francisco" width="280" /></a><br />
+      <sub>Bay Wheels Bikeshare Pulse</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/city-of-san-francisco/vim3d-sf-starter#street-tree-canopy-alamo-square-and-the-lower-haight"><img src="https://raw.githubusercontent.com/city-of-san-francisco/assets/main/renders/street-tree-canopy.jpg" alt="Street tree canopies around Alamo Square and the Lower Haight" width="280" /></a><br />
+      <sub>Street Tree Canopy</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/city-of-san-francisco/vim3d-sf-starter#valencia-street-food-inspections-and-business-activity"><img src="https://raw.githubusercontent.com/city-of-san-francisco/assets/main/renders/corridor-health-aerial.jpg" alt="Aerial view of Valencia Street with historical food inspections and registered business activity" width="280" /></a><br />
+      <sub>Valencia Street Corridor</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/city-of-san-francisco/vim3d-sf-starter#sf-public-safety-pulse"><img src="https://raw.githubusercontent.com/city-of-san-francisco/assets/main/renders/sf-public-safety-pulse.jpg" alt="Fire and EMS calls and SFPD incident counts over SoMa intersections" width="280" /></a><br />
+      <sub>SF Public Safety Pulse</sub>
+    </td>
+  </tr>
 </table>
 
 ## Start here
