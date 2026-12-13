@@ -48,6 +48,26 @@ Explore open-source San Francisco scenes built with [vim3d-sf-starter](https://g
       <sub>Golden Gate Park</sub>
     </td>
   </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/city-of-san-francisco/vim3d-sf-starter/blob/main/.agents/skills/sf-zoning-envelope/SKILL.md"><img src="https://raw.githubusercontent.com/city-of-san-francisco/assets/main/renders/downtown-zoning.jpg" alt="Downtown zoning districts and translucent height envelopes" width="280" /></a><br />
+      <sub>Downtown Zoning</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://raw.githubusercontent.com/city-of-san-francisco/assets/main/renders/downtown-zoning-closeup.jpg"><img src="https://raw.githubusercontent.com/city-of-san-francisco/assets/main/renders/downtown-zoning-closeup.jpg" alt="Close-up of height envelopes and color-coded buildings" width="280" /></a><br />
+      <sub>Height Envelope Close-Up</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://raw.githubusercontent.com/city-of-san-francisco/assets/main/renders/downtown-zoning-live-before-after.jpg"><img src="https://raw.githubusercontent.com/city-of-san-francisco/assets/main/renders/downtown-zoning-live-before-after.jpg" alt="Live zoning layers before and during a camera pan" width="280" /></a><br />
+      <sub>Live Layers While Panning</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/city-of-san-francisco/vim3d-sf-starter#civic-pulse-development-and-311-in-soma"><img src="https://raw.githubusercontent.com/city-of-san-francisco/assets/main/renders/civic-pulse-overview-and-zoom.jpg" alt="Overview and low-angle views of SoMa showing development projects and 311 cases" width="280" /></a><br />
+      <sub>Civic Pulse</sub>
+    </td>
+  </tr>
 </table>
 
 ## Start here
