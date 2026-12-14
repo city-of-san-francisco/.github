@@ -4,16 +4,16 @@ Pick a task, give your agent the matching skills, and paste a [starter prompt](#
 
 ## Build a scene or work with live map data
 
-Clone [vim3d-sf-starter](https://github.com/city-of-san-francisco/vim3d-sf-starter) and open it as your agent's workspace. The following six skills are already checked in under [`.agents/skills/`](https://github.com/city-of-san-francisco/vim3d-sf-starter/tree/main/.agents/skills):
+Clone [vim3d-sf-starter](https://github.com/san-francisco-data/vim3d-sf-starter) and open it as your agent's workspace. The following six skills are already checked in under [`.agents/skills/`](https://github.com/san-francisco-data/vim3d-sf-starter/tree/main/.agents/skills):
 
 | Skill | Use it for |
 | --- | --- |
-| [`sf-scenes`](https://github.com/city-of-san-francisco/vim3d-sf-starter/blob/main/.agents/skills/sf-scenes/SKILL.md) | Choosing a starter recipe, editing its config and graph, and checking the result. |
-| [`sf-geodata`](https://github.com/city-of-san-francisco/vim3d-sf-starter/blob/main/.agents/skills/sf-geodata/SKILL.md) | Finding verified SF dataset IDs and fields, querying a small area, and crediting sources. |
-| [`vim3d-scenes`](https://github.com/city-of-san-francisco/vim3d-sf-starter/blob/main/.agents/skills/vim3d-scenes/SKILL.md) | Vim3D scene syntax, cameras, lighting, animation, and checks. |
-| [`vim3d-channel-expressions`](https://github.com/city-of-san-francisco/vim3d-sf-starter/blob/main/.agents/skills/vim3d-channel-expressions/SKILL.md) | Driving parameters with `expr`, `$F`/`$T`, `ch()`/`chf()`/`cht()`, `/ch` channels, audio and plugin channels, and point expressions. |
-| [`vim3d-public-data`](https://github.com/city-of-san-francisco/vim3d-sf-starter/blob/main/.agents/skills/vim3d-public-data/SKILL.md) | Choosing public-data readers and bounding requests and caches to the view. |
-| [`vim3d-city-gis`](https://github.com/city-of-san-francisco/vim3d-sf-starter/blob/main/.agents/skills/vim3d-city-gis/SKILL.md) | Projecting and rendering geospatial layers, terrain, and buildings together. |
+| [`sf-scenes`](https://github.com/san-francisco-data/vim3d-sf-starter/blob/main/.agents/skills/sf-scenes/SKILL.md) | Choosing a starter recipe, editing its config and graph, and checking the result. |
+| [`sf-geodata`](https://github.com/san-francisco-data/vim3d-sf-starter/blob/main/.agents/skills/sf-geodata/SKILL.md) | Finding verified SF dataset IDs and fields, querying a small area, and crediting sources. |
+| [`vim3d-scenes`](https://github.com/san-francisco-data/vim3d-sf-starter/blob/main/.agents/skills/vim3d-scenes/SKILL.md) | Vim3D scene syntax, cameras, lighting, animation, and checks. |
+| [`vim3d-channel-expressions`](https://github.com/san-francisco-data/vim3d-sf-starter/blob/main/.agents/skills/vim3d-channel-expressions/SKILL.md) | Driving parameters with `expr`, `$F`/`$T`, `ch()`/`chf()`/`cht()`, `/ch` channels, audio and plugin channels, and point expressions. |
+| [`vim3d-public-data`](https://github.com/san-francisco-data/vim3d-sf-starter/blob/main/.agents/skills/vim3d-public-data/SKILL.md) | Choosing public-data readers and bounding requests and caches to the view. |
+| [`vim3d-city-gis`](https://github.com/san-francisco-data/vim3d-sf-starter/blob/main/.agents/skills/vim3d-city-gis/SKILL.md) | Projecting and rendering geospatial layers, terrain, and buildings together. |
 
 The channel expressions skill summarizes the [Vim3D 2.0 specification](https://github.com/pyramation/vim3d/blob/master/docs/SPEC-2.md), which is the normative reference. District recipes and compiled scenes are Flow-Based Programming graphs; read the [`fbp` skill](https://github.com/constructive-io/fbp/blob/main/.agents/skills/fbp/SKILL.md) before editing graph structure.
 
@@ -29,16 +29,16 @@ The channel expressions skill summarizes the [Vim3D 2.0 specification](https://g
 
 ## Work on PostgreSQL modules or tests
 
-Browse the [`sf-rag-utils` skill source](https://github.com/city-of-san-francisco/sf-rag-utils/tree/main/skills). Start with [`pgpm-cli`](https://github.com/city-of-san-francisco/sf-rag-utils/blob/main/skills/pgpm-cli/SKILL.md) for local commands, [`pgpm-changes`](https://github.com/city-of-san-francisco/sf-rag-utils/blob/main/skills/pgpm-changes/SKILL.md) for deploy/revert/verify migrations, and [`pgpm-testing`](https://github.com/city-of-san-francisco/sf-rag-utils/blob/main/skills/pgpm-testing/SKILL.md) for isolated database tests.
+Browse the [`sf-rag-utils` skill source](https://github.com/san-francisco-data/sf-rag-utils/tree/main/skills). Start with [`pgpm-cli`](https://github.com/san-francisco-data/sf-rag-utils/blob/main/skills/pgpm-cli/SKILL.md) for local commands, [`pgpm-changes`](https://github.com/san-francisco-data/sf-rag-utils/blob/main/skills/pgpm-changes/SKILL.md) for deploy/revert/verify migrations, and [`pgpm-testing`](https://github.com/san-francisco-data/sf-rag-utils/blob/main/skills/pgpm-testing/SKILL.md) for isolated database tests.
 
 From the root of the workspace where you want the skills, use the [Skills CLI](https://github.com/vercel-labs/skills) with Node.js/npm:
 
 ```sh
-npx --yes skills add city-of-san-francisco/sf-rag-utils --list
-npx --yes skills add city-of-san-francisco/sf-rag-utils --skill pgpm-cli pgpm-changes pgpm-testing --agent codex --yes
+npx --yes skills add san-francisco-data/sf-rag-utils --list
+npx --yes skills add san-francisco-data/sf-rag-utils --skill pgpm-cli pgpm-changes pgpm-testing --agent codex --yes
 ```
 
-The first command lists discoverable skills without installing them. Replace `codex` with `claude-code`, `cursor`, or `devin` for the corresponding agent. You can also give an agent the three linked files directly. Use the [workspace README](https://github.com/city-of-san-francisco/sf-rag-utils#quick-start) to set up its dependencies and local PostgreSQL.
+The first command lists discoverable skills without installing them. Replace `codex` with `claude-code`, `cursor`, or `devin` for the corresponding agent. You can also give an agent the three linked files directly. Use the [workspace README](https://github.com/san-francisco-data/sf-rag-utils#quick-start) to set up its dependencies and local PostgreSQL.
 
 ## Starter prompts
 
@@ -61,5 +61,5 @@ The first command lists discoverable skills without installing them. Replace `co
 ## Data and scene gotchas
 
 - **Query for the view.** Check the DataSF view's metadata for the actual geometry and ID fields. Bound Socrata geometry requests with the current WGS84 bounding box and paginate in a stable order; `intersects` returns whole features, not clipped shapes. The starter uses scalar longitude/latitude filters for street trees. Its neighborhood overview intentionally uses the citywide endpoint.
-- **Commit references, not downloads.** Keep source URLs, query logic, recipes, and attribution in Git, not fetched datasets, tiles, or generated scenes. Check [source terms and credits](https://github.com/city-of-san-francisco/vim3d-sf-starter/blob/main/ATTRIBUTION.md) before reusing data.
+- **Commit references, not downloads.** Keep source URLs, query logic, recipes, and attribution in Git, not fetched datasets, tiles, or generated scenes. Check [source terms and credits](https://github.com/san-francisco-data/vim3d-sf-starter/blob/main/ATTRIBUTION.md) before reusing data.
 - **Choose the right check.** `--offline` skips all network sources, while `--flat` only skips elevation and still fetches vector layers. With dependencies installed, run `pnpm build`, `pnpm check`, and `pnpm test` from the starter root for network-free checks. Rendering needs Chrome or Chromium; keep `dist/materials/` with any scene you move.
