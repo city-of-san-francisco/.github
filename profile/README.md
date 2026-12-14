@@ -11,7 +11,7 @@
 
 San Francisco Data is an independent open-source collection of civic data guides, developer tools, and 3D examples for San Francisco. Query public datasets through [DataSF](https://data.sf.gov/) and its Socrata API, or use Vim3D to turn public map layers, terrain, and reusable models into scenes.
 
-> This project is not affiliated with the City and County government.
+> San Francisco Data is an independent community project and is not affiliated with or endorsed by the City and County of San Francisco.
 
 **Working with an AI agent?** Start with the [Agent Skills Quickstart](https://github.com/san-francisco-data/.github/blob/main/AGENT_SKILLS.md) for installable skills and prompts you can paste into your agent.
 
@@ -124,7 +124,7 @@ The generated scene is at `packages/sf-scenes/dist/alamo-square.vim3d`. Offline 
 
 | Repository | What you'll find |
 | --- | --- |
-| [San Francisco Civic Data & APIs](https://github.com/san-francisco-data/city-of-san-francisco) | Developer reference for DataSF, transit, 311, housing, and other public datasets and APIs. |
+| [San Francisco Civic Data & APIs](https://github.com/san-francisco-data/san-francisco-data) | Developer reference for DataSF, transit, 311, housing, and other public datasets and APIs. |
 | [vim3d-sf-starter](https://github.com/san-francisco-data/vim3d-sf-starter) | Scene recipes, DataSF loaders, procedural models, and agent skills. |
 | [sf-boilerplates](https://github.com/san-francisco-data/sf-boilerplates) | Templates for scaffolding PostgreSQL workspaces and modules with pgpm. |
 | [sf-rag-utils](https://github.com/san-francisco-data/sf-rag-utils) | A pgpm workspace for database-backed AI applications, with PostgreSQL development and testing skills. |
