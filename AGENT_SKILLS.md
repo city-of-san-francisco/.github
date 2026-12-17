@@ -4,7 +4,7 @@ Pick a task, give your agent the matching skills, and paste a [starter prompt](#
 
 ## Build a scene or work with live map data
 
-Clone [San Francisco 3D Examples](https://github.com/san-francisco-data/sf-3d) and open it as your agent's workspace. The following six skills are already checked in under [`.agents/skills/`](https://github.com/san-francisco-data/sf-3d/tree/main/.agents/skills):
+Clone [3D San Francisco](https://github.com/san-francisco-data/sf-3d) and open it as your agent's workspace. The following six skills are already checked in under [`.agents/skills/`](https://github.com/san-francisco-data/sf-3d/tree/main/.agents/skills):
 
 | Skill | Use it for |
 | --- | --- |

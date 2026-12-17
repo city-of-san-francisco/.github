@@ -50,14 +50,14 @@ curl -fsS 'https://api.511.org/transit/gtfsoperators?api_key=YOUR_KEY'
 | [sf-rag-utils](https://github.com/san-francisco-data/sf-rag-utils) | A pgpm workspace for database-backed AI applications, with PostgreSQL development and testing skills. |
 | [housing-hub](https://github.com/san-francisco-data/housing-hub) | A civic-tech workspace for making San Francisco housing data easier to use. |
 | [where2liv](https://github.com/san-francisco-data/where2liv) | A home energy cost estimator and route-planning project. |
-| [sf-3d](https://github.com/san-francisco-data/sf-3d) | San Francisco 3D Examples: runnable scene recipes, DataSF loaders, and procedural models. |
+| [sf-3d](https://github.com/san-francisco-data/sf-3d) | 3D San Francisco: runnable scene recipes, DataSF loaders, and procedural models. |
 | [license](https://github.com/san-francisco-data/license) | The San Francisco License for open-source software. Check dataset terms separately. |
 
 **Working with an AI agent?** Start with the [Agent Skills Quickstart](https://github.com/san-francisco-data/.github/blob/main/AGENT_SKILLS.md) for installable skills and prompts you can paste into your agent.
 
 ## Civic Data Showcase
 
-See how public data can help explain zoning, housing, city services, and more. Each scene links to its data sources and a runnable example in [San Francisco 3D Examples](https://github.com/san-francisco-data/sf-3d).
+See how public data can help explain zoning, housing, city services, and more. Each scene links to its data sources and a runnable example in [3D San Francisco](https://github.com/san-francisco-data/sf-3d).
 
 <table>
   <tr>
