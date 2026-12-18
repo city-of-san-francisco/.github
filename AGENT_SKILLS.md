@@ -16,12 +16,14 @@ Clone [3D San Francisco](https://github.com/san-francisco-data/sf-3d) and open i
 
 The scenes skill summarizes the [scene specification](https://github.com/constructive-io/constructive-3d/blob/main/docs/SPEC.md), which is the normative reference. In the [local geographic frame](https://github.com/constructive-io/constructive-3d/blob/main/docs/SPEC.md#coordinate-system-and-units), 1 scene unit = 1 meter, +X is east, +Y is up, and −Z is north. District recipes and compiled scenes are Flow-Based Programming graphs; read the [`fbp` skill](https://github.com/constructive-io/fbp/blob/main/.agents/skills/fbp/SKILL.md) before editing graph structure.
 
-- **Codex, Cursor, or [Devin CLI](https://docs.devin.ai/cli/extensibility/skills/overview):** Use the checked-in `.agents/skills/` directly. Name the skills you want in your prompt.
-- **[Claude Code](https://code.claude.com/docs/en/skills):** From the starter checkout, copy the whole skill set to its project skill directory so the skills can still link to each other:
+From the starter checkout, install the upstream Constructive3D skills with `npx skills add constructive-io/constructive-3d`.
+
+- **Codex, Cursor, or [Devin CLI](https://docs.devin.ai/cli/extensibility/skills/overview):** Use the checked-in `sf-*` skills under `.agents/skills/` directly. Name the skills you want in your prompt.
+- **[Claude Code](https://code.claude.com/docs/en/skills):** From the starter checkout, copy the checked-in `sf-*` skills to its project skill directory:
 
   ```sh
   mkdir -p .claude/skills
-  cp -R .agents/skills/. .claude/skills/
+  cp -R .agents/skills/sf-* .claude/skills/
   ```
 
 - **Devin web or any agent without project skill discovery:** Select or clone the starter, then tell the agent to read `.agents/skills/sf-scenes/SKILL.md` and `.agents/skills/sf-geodata/SKILL.md` and follow their companion links. If the agent cannot see the checkout, attach the relevant files or paste their contents.
