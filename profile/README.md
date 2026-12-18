@@ -57,51 +57,51 @@ curl -fsS 'https://api.511.org/transit/gtfsoperators?api_key=YOUR_KEY'
 
 ## Civic Data Showcase
 
-See how public data can help explain zoning, housing, city services, and more. Each scene links to its data sources and a runnable example in [3D San Francisco](https://github.com/san-francisco-data/sf-3d).
+See how public data can help explain zoning, housing, city services, and more. Each scene links to a runnable example in [3D San Francisco](https://github.com/san-francisco-data/sf-3d) that lists its data sources.
 
 <table>
   <tr>
     <td align="center" width="33%">
-      <img src="https://raw.githubusercontent.com/san-francisco-data/assets/main/renders/downtown-zoning.jpg" alt="Downtown zoning districts and translucent height envelopes" width="280" /><br />
-      <strong>Downtown Zoning</strong><br />
-      <sub><a href="https://data.sf.gov/d/3i4a-hu95">Zoning Districts</a> and <a href="https://data.sf.gov/d/h9wh-cg3m">Height and Bulk Districts</a></sub><br />
-      <sub><a href="https://github.com/san-francisco-data/sf-3d/blob/main/.agents/skills/sf-zoning-envelope/SKILL.md">Run example</a></sub>
+      <a href="https://github.com/san-francisco-data/sf-3d#downtown-zoning"><img src="https://raw.githubusercontent.com/san-francisco-data/assets/main/renders/downtown-zoning.jpg" alt="Downtown zoning districts and translucent height envelopes" width="280" /><br />
+      <strong>Downtown Zoning</strong></a><br />
+      <sub>Zoning Districts and Height and Bulk Districts</sub><br />
+      <sub><a href="https://github.com/san-francisco-data/sf-3d#downtown-zoning">Run example</a></sub>
     </td>
     <td align="center" width="33%">
-      <img src="https://raw.githubusercontent.com/san-francisco-data/assets/main/renders/civic-pulse-overview-and-zoom.jpg" alt="Overview and low-angle views of SoMa showing development projects and 311 cases" width="280" /><br />
-      <strong>Civic Pulse</strong><br />
-      <sub><a href="https://data.sf.gov/d/6jgi-cpb4">Development Pipeline</a> and <a href="https://data.sf.gov/d/vw6y-z8j6">311 Cases</a></sub><br />
+      <a href="https://github.com/san-francisco-data/sf-3d#civic-pulse-development-and-311-in-soma"><img src="https://raw.githubusercontent.com/san-francisco-data/assets/main/renders/civic-pulse-overview-and-zoom.jpg" alt="Overview and low-angle views of SoMa showing development projects and 311 cases" width="280" /><br />
+      <strong>Civic Pulse</strong></a><br />
+      <sub>Development Pipeline and 311 Cases</sub><br />
       <sub><a href="https://github.com/san-francisco-data/sf-3d#civic-pulse-development-and-311-in-soma">Run example</a></sub>
     </td>
     <td align="center" width="33%">
-      <img src="https://raw.githubusercontent.com/san-francisco-data/assets/main/renders/embarcadero-flood-storm-surge.jpg" alt="Modeled storm-surge inundation along the Embarcadero and at the Ferry Building" width="280" /><br />
-      <strong>Embarcadero Flood Simulation</strong><br />
-      <sub><a href="https://data.sf.gov/d/ynuv-fyni">Building Footprints</a> and <a href="https://tidesandcurrents.noaa.gov/datums.html?id=9414290">NOAA San Francisco tidal datums</a></sub><br />
-      <sub><a href="https://github.com/san-francisco-data/sf-3d/blob/main/.agents/skills/embarcadero-flood-sim/SKILL.md">Run example</a></sub>
+      <a href="https://github.com/san-francisco-data/sf-3d#embarcadero-flood-and-sea-level-rise-simulation"><img src="https://raw.githubusercontent.com/san-francisco-data/assets/main/renders/embarcadero-flood-storm-surge.jpg" alt="Modeled storm-surge inundation along the Embarcadero and at the Ferry Building" width="280" /><br />
+      <strong>Embarcadero Flood Simulation</strong></a><br />
+      <sub>Building Footprints and NOAA San Francisco tidal datums</sub><br />
+      <sub><a href="https://github.com/san-francisco-data/sf-3d#embarcadero-flood-and-sea-level-rise-simulation">Run example</a></sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="33%">
-      <img src="https://raw.githubusercontent.com/san-francisco-data/assets/main/renders/sf-permits-housing-hero.png" alt="Housing permit and affordable housing pipeline markers across the skyline from SoMa" width="280" /><br />
-      <strong>Housing Permits</strong><br />
-      <sub><a href="https://data.sf.gov/d/p4e4-a5a7">Building Permits</a> and the <a href="https://data.sf.gov/d/aaxw-2cb8">Affordable Housing Pipeline</a></sub><br />
+      <a href="https://github.com/san-francisco-data/sf-3d#housing-permits-and-the-affordable-housing-pipeline"><img src="https://raw.githubusercontent.com/san-francisco-data/assets/main/renders/sf-permits-housing-hero.png" alt="Housing permit and affordable housing pipeline markers across the skyline from SoMa" width="280" /><br />
+      <strong>Housing Permits</strong></a><br />
+      <sub>Building Permits and the Affordable Housing Pipeline</sub><br />
       <sub><a href="https://github.com/san-francisco-data/sf-3d#housing-permits-and-the-affordable-housing-pipeline">Run example</a></sub>
     </td>
     <td align="center" width="33%">
-      <img src="https://raw.githubusercontent.com/san-francisco-data/assets/main/renders/sf-public-safety-pulse.jpg" alt="Fire and EMS calls and SFPD incident counts over SoMa intersections" width="280" /><br />
-      <strong>SF Public Safety Pulse</strong><br />
-      <sub><a href="https://data.sf.gov/d/nuek-vuh3">Fire/EMS Calls</a> and <a href="https://data.sf.gov/d/wg3w-h783">SFPD Incident Reports</a></sub><br />
+      <a href="https://github.com/san-francisco-data/sf-3d#sf-public-safety-pulse"><img src="https://raw.githubusercontent.com/san-francisco-data/assets/main/renders/sf-public-safety-pulse.jpg" alt="Fire and EMS calls and SFPD incident counts over SoMa intersections" width="280" /><br />
+      <strong>SF Public Safety Pulse</strong></a><br />
+      <sub>Fire/EMS Calls and SFPD Incident Reports</sub><br />
       <sub><a href="https://github.com/san-francisco-data/sf-3d#sf-public-safety-pulse">Run example</a></sub>
     </td>
     <td align="center" width="33%">
-      <img src="https://raw.githubusercontent.com/san-francisco-data/assets/main/renders/sf-skyline-sunset.jpg" alt="Downtown San Francisco skyline at sunset" width="280" /><br />
-      <strong>Downtown Skyline</strong><br />
-      <sub><a href="https://data.sf.gov/d/ynuv-fyni">Building Footprints</a> with procedural landmarks</sub><br />
-      <sub><a href="https://github.com/san-francisco-data/sf-3d#getting-started">Setup guide</a> · <a href="https://github.com/san-francisco-data/sf-3d/blob/main/packages/sf-scenes/districts/bay-bridge-sunset.fbp.json">Scene recipe</a></sub>
+      <a href="https://github.com/san-francisco-data/sf-3d#downtown-skyline-and-bay-bridge"><img src="https://raw.githubusercontent.com/san-francisco-data/assets/main/renders/sf-skyline-sunset.jpg" alt="Downtown San Francisco skyline at sunset" width="280" /><br />
+      <strong>Downtown Skyline</strong></a><br />
+      <sub>Building Footprints with procedural landmarks</sub><br />
+      <sub><a href="https://github.com/san-francisco-data/sf-3d#downtown-skyline-and-bay-bridge">Run example</a></sub>
     </td>
   </tr>
 </table>
 
-To run the Downtown Skyline example, follow the setup guide above and run `pnpm scene bay-bridge-sunset` from the `sf-3d` checkout. The flood simulation is an illustrative scenario, not a forecast.
+The flood simulation is an illustrative scenario, not a forecast.
 
 To contribute, open an issue or pull request in the repository that owns the docs, tool, or scene you want to improve.
